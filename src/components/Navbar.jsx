@@ -22,7 +22,7 @@ const Navbar = () => {
   }, [location]);
 
   return (
-    <nav className={`navbar ${scrolled ? 'scrolled' : ''}`} style={{ padding: scrolled ? '10px 0' : '20px 0' }}>
+    <nav className={`navbar ${scrolled ? 'scrolled' : ''} navbar-mobile-fixed`} style={{ padding: scrolled ? '10px 0' : '20px 0' }}>
       <div className="nav-container">
         <Link to="/" className="logo">
           <img src={LogoImage} alt="Lumina Biyoenerji" className="logo-img" />
